@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# FuseBeads Studio
 
-# Run and deploy your AI Studio app
+## Overview
 
-This contains everything you need to run your app locally.
+FuseBeads Studio is a web application that allows users to upload photos and transform them into bead patterns using Fuse Beads. The app recognizes colors in the uploaded image and generates a customizable base, enabling users to create unique crafts.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1wEUpbIEwkYfnfZDdFyEMCx_fB6y5evUe
+## Technologies Used
+
+Google AI Studio: For image recognition and color analysis.
+React: For building the user interface.
+Features
+
+Upload images from any device (gallery, camera, or file upload).
+Automatic color recognition and pattern generation.
+Options to enlarge and modify patterns.
+Adjust brightness and contrast to fine-tune colors.
+AI integration: Enter your Gemini Token to generate images based on your own parameters.
 
 ## Run Locally
+Prerequisites: Node.js
 
-**Prerequisites:**  Node.js
+Install dependencies: npm install
+Set the GEMINI_API_KEY in .env.local to your Gemini API key
+Run the app: npm run dev
 
+## Contributing
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Contributions are welcome! If you’d like to add features or report bugs, feel free to open an issue or submit a pull request.
+
+## License
+
+This project is licensed under the MIT License.
+
+## Acknowledgements
+
+Thanks to my daughter Daphne for inspiring this project and to the open-source community for their invaluable resources and support.
